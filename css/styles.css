@@ -1880,3 +1880,51 @@ p {
   outline: 2px solid var(--color-gold);
   outline-offset: 2px;
 }
+
+/* ============================================================
+   LEGAL DISCLAIMER
+   ============================================================ */
+.footer-disclaimer {
+  padding: var(--space-lg) 0;
+  margin-bottom: var(--space-lg);
+  border-top: 1px solid var(--color-dark-border);
+  border-bottom: 1px solid var(--color-dark-border);
+}
+
+.footer-disclaimer p {
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: var(--color-mid-gray);
+  max-width: 100%;
+}
+
+.footer-disclaimer strong {
+  color: var(--color-light-gray);
+  font-weight: 600;
+}
+
+/* 4-column value proposition */
+@media (max-width: 1024px) {
+  .mv-grid[style*="repeat(4"] {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .mv-grid[style*="repeat(4"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* 5-column approach grid */
+@media (max-width: 1200px) {
+  .partner-types[style*="repeat(5"] {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .partner-types[style*="repeat(5"] {
+    grid-template-columns: 1fr !important;
+  }
+}
